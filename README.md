@@ -12,7 +12,7 @@ abzuarbeiten.
 ## Warum das existiert
 
 Die Bausteine stammen aus einer produktiv laufenden Vereinswebsite.
-Der Verein hat rund 160 Mitglieder, zwei ehrenamtliche Admins und kein
+Der Verein hat rund 80 Mitglieder, zwei ehrenamtliche Admins und kein
 IT-Budget. Jede Abhängigkeit, die irgendwann ein Update braucht, ist
 dort ein Problem — nicht sofort, sondern in zwei Jahren, wenn niemand
 mehr weiß, wie das System funktioniert.
