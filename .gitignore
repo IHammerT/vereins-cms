@@ -1,0 +1,22 @@
+# Zugangsdaten – niemals committen
+config.php
+*.env
+.env
+
+# Laufzeit
+*.log
+tmp/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Betriebssystem
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Abhängigkeiten
+node_modules/
+vendor/
